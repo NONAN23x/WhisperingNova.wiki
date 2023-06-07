@@ -5,6 +5,10 @@ Here you will find all kinds of resources/faqs/tips and tricks related to runnin
 
 ## How to get started
 To get started simply refer to the README.md file on how to download the project, you can clone this [repo](https://github.com/NONAN23x/WhisperingNova), fork it, or even download the zip archive of it
+#### to clone:
+```
+git clone https://github.com/NONAN23x/WhisperingNova
+```
 
 After obtaining the source using the aforementioned ways, you need to set up your Python environment, first, make sure that Python is installed in the first place [Click Me!](https://github.com/NONAN23x/WhisperingNova/wiki/Getting-Python)
 
@@ -12,9 +16,11 @@ Now, you've got Python installed on your computer, next you would want to have i
 Grab your API key [here!](https://platform.openai.com/account/api-keys)
 
 It is recommended to have your API token sitting in your environment variables, but if you are unsure of how to set one for yourself, then refer to the steps according to your computer operating system:
-### Windows
+
+#### Windows
 Hell na I aint explaining this part mate, go do your own [research](https://phoenixnap.com/kb/windows-set-environment-variable)
-### Linux
+
+#### Linux
 Simply open up a terminal, and export your key like this, let's say 'key' is your actual key
 ```
 export OPENAPIKEY='key'
