@@ -1,26 +1,29 @@
-Now, if you want to install Python, but do not know how to, then I do hope you are aware of the operating system present inside your Computer Device, in case you do not, right click on the desktop and try to create a new folder/file with the name of `con` if it is successful #@!
-Enough jokes
-
-Follow the below steps
+Follow the below steps to get Python on your Operating System
 
 ## Windows
-It is recommended to install the latest version of python directly from the Microsoft's Store, because it will setup necessary environment and will also add python to the `path`, which is important
-After installing python you may confirm it is running by deploying a python shell using your command line of choice (Terminal/CommandPrompt/Powershell)
+It is recommended to install the latest version of Python directly from Microsoft's Store because it will set up the necessary environment and will also add Python to the `path`, which is important.
+After installing Python you may confirm it is running by deploying a Python shell using your command line of choice (Terminal/CommandPrompt/Powershell)
 ```
-python
+Python
 ```
+If the interactive command prompt, denoted by `>>>` pops up then Python was successfully installed.
 
 ## Linux
-Now now, we all know that there's no point in explaining that here, because you dont need to worry about programming setup in linux, however, just in case you do not know if you have python or not, you can simply install that using the command, run it inside your terminal
+There's no reason to explain this, Because worrying about such things is not a Linux user's problem, however, just in case you do not know if you have Python or not, you can simply install that using the terminal, run it inside your terminal
 
-### for debian based distros (ubuntu/pop!_os/kali/mint/etc)
+### for Debian-based distros (ubuntu/pop!_os/kali/mint/etc)
 ```
 sudo apt install python
 ```
-### for arch based distros (why are you even here!)
+### for Arch-based distros (why are you even here!)
 ```
 sudo pacman -S python
 ```
 
-And its done~
-You now have python installed on your PC~~~
+## Mac
+To install Python on your MacOS, you can use the official installer by visiting the website, or you can do it via the command line if you have homebrew installed.
+```
+brew install python3
+```
+
+You now have a working Python interpreter on your system
