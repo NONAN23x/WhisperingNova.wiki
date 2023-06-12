@@ -1,7 +1,6 @@
-# Welcome to the WhisperingNova Wiki!
+# Welcome to the WhisperingNova (V1.0) Wiki!
 
-Hi there, if you're looking for WhisperingNova Wiki (Version v1.0). 
-Then you've come to the right place.
+Hi there, if you're looking for WhisperingNova Wiki. Then you've come to the right place.
 Here you will find all kinds of resources/faqs/tips and tricks related to running this program
 
 ## How to get started
