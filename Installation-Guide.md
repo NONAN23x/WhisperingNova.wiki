@@ -10,5 +10,7 @@ This guide is written for WhisperingNova v1.0, if you think there's a version mi
 ### 2) Install Docker
 - Get docker up and running on your computer. [read this](https://github.com/NONAN23x/WhisperingNova/wiki/Installing-Docker)
 
+### 4) OPTION 1: Run the program, app.py. Or if you are not comfortable with viewing the code then you can try step two, this does not require you to have Python installed on your computer
+
 ### 3) Download the project from the releases section
-- Now all you have to do is run the file, enjoy
+- Download the application based on your operating system.
