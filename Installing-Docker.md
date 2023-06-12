@@ -20,10 +20,13 @@ sudo pacman -S docker-compose
 
 ## Windows
 Please do your own research
+
 ---
 
 ## Mac
-WIll update soon
+```
+brew cask install docker
+```
 
 ---
 
