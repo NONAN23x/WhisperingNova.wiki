@@ -1,1 +1,24 @@
-# Docker Installation Steps
+Docker comes in a GUI called Docker Desktop for Windows and MacOS only, and on Linux, we do not make use of graphical applications often so we do not have that kind of software, we only rely on the terminal, so the docker installation setup for this guide will be focused entirely on the command line.
+---
+## Linux
+We need two pieces of software, a docker engine, and a docker-compose service to get it spun up fast and automatically on boot
+
+#### Debian-Based Distros (Ubuntu/Pop!_OS/Kali/Mint/Elementary/etc)
+```
+sudo apt install docker.io    # docker engine
+sudo apt install docker-compose    #docker compose service
+```
+
+#### Arch-Based Distros (Manjaro/Endeavour/etc)
+```
+sudo pacman -Syu docker
+sudo pacman -S docker-compose
+```
+---
+
+## Windows
+Please do your own research
+---
+
+## Mac
+WIll update soon
