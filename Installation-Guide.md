@@ -2,7 +2,7 @@
 ## This guide is written for WhisperingNova v1.0, if you think there's a version mismatch, kindly let me know, or create an issue on GitHub
 ---
 ### 1) Install Python
-- Refer [this]() to get Python installed
+- Refer [this](https://github.com/NONAN23x/WhisperingNova/wiki/Getting-Python) to get Python installed
 - Install dependencies mentioned in the requirements.txt file
 
 ### 2) Install Docker
