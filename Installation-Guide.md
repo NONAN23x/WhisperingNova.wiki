@@ -1,6 +1,5 @@
-# Welcome to WhisperingNova's Installation guide!!!
-# In this guide I will try to explain how can you set up the environment required to run this program.
-# This guide is written for WhisperingNova v1.0, if you think there's a version mismatch, kindly let me know,or create an issue on github
+# Welcome to WhisperingNova's Installation guide!!! In this guide, I will try to explain how can you set up the environment required to run this program.
+## This guide is written for WhisperingNova v1.0, if you think there's a version mismatch, kindly let me know, or create an issue on GitHub
 ---
 ### 1) Install Python
 - Refer [this]() to get Python installed
