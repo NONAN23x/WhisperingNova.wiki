@@ -6,7 +6,7 @@
 - Install dependencies mentioned in the requirements.txt file
 
 ### 2) Install Docker
-- Get docker up and running on your computer. [read this]()
+- Get docker up and running on your computer. [read this](https://github.com/NONAN23x/WhisperingNova/wiki/Installing-Docker)
 
 ### 3) Download the project from the releases section
 - Now all you have to do is run the file, enjoy
