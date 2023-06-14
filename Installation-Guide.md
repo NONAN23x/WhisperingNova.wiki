@@ -1,5 +1,5 @@
 This guide will walk you through setting up the necessary environment for this program to work.
-This guide is written for WhisperingNova v1.0 if you think there's a version mismatch, write to us, or create an issue
+This guide is written for `WhisperingNova v1.0` if you think there's a version mismatch, write to us, or create an issue
 
 ---
 ### 1) Install Python
@@ -31,3 +31,6 @@ pip install -r requirements.txt
 ## Setup is complete now, to run the program:
 (I assume you are using VS Code, or PyCharm, because they have a dedicated play button to run a python file)
 - Run `app.py`
+or if you prefer this way, mark as executable and then simply, like a nerd:
+`./app.py`
+
