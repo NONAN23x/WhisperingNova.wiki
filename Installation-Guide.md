@@ -4,16 +4,30 @@ This guide is written for WhisperingNova v1.0 if you think there's a version mis
 ---
 ### 1) Install Python
 - You can read [this](https://github.com/NONAN23x/WhisperingNova/wiki/Getting-Python) to get Python installed
-- You also need to install the required dependencies/modules mentioned in the requirements.txt file
-```
-pip install -r requirements.txt
-```
 
 ### 2) Set up Docker
 - Get docker up and running on your computer. [read this](https://github.com/NONAN23x/WhisperingNova/wiki/Installing-Docker)
 
-### 4) OPTION 1: Run the program, app.py. 
-- Or if you are not comfortable with viewing the code then you can try step two, this does not require you to have Python installed on your computer
+### 4) Clone the repository
+- Run this command on your preferred Terminal/CommandPrompt/Shell
+```
+git clone https://github.com/NONAN23x/WhisperingNova
+```
+- Above command will download the project to your computer, A new folder called `WhisperingNova` will be created, navigate to this folder using command line
+`cd WhisperingNova`
 
-### 3) OPTION 2: Download the project from the releases section
-- Download the application based on your operating system. complete the setup, and launch it
+### 5) Initialize Docker Images, (Only need to do this once, and they will persist across boots)
+- Make sure you are in the project folder, (inside WhisperingNova), and now issue the following command to run the required docker images
+```
+docker-compose up -d
+```
+
+### 6) Install required python dependencies
+- Make sure you are in the correct folder, and the file `requirements.txt` is present. Now you may manually install the modules using `pip`, or you want to automate the process run the following command
+```
+pip install -r requirements.txt
+```
+
+## Setup is complete now, to run the program:
+(I assume you are using VS Code, or PyCharm, because they have a dedicated play button to run a python file)
+- Run `app.py`
