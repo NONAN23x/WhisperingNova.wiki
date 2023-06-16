@@ -19,7 +19,15 @@ sudo pacman -S docker-compose
 ---
 
 ## Windows
-Please do your own research
+You will need Docker Desktop, and Windows Subsystem for Linux (WSL2) for the program to work.
+
+Install Docker Desktop from this [page](https://www.docker.com/)
+
+After completion, make sure to install WSL2, and update if you have WSL. Issue the following command in your terminal of choice
+```
+wsl --install
+```
+Now wait for the setup to complete
 
 ---
 
