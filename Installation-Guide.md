@@ -34,3 +34,6 @@ pip install -r requirements.txt
 or if you prefer this way, mark as executable and then simply, like a nerd:
 `./app.py`
 
+### (Optional)
+If you do not have python installed, or simply do not want to open up a folder for it, you may read to the [releases] section and install a built application for your system, there also will be a docker.yml file, so yeah you need to have at least docker running for this version, After docker has finished pulling and the containers are started, open the exe and complete the setup, also make sure to install the application on desktop or documents folder, but not on Program Files or Program File (x86) if it asks for it
+
