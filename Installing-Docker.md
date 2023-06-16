@@ -23,9 +23,9 @@ You will need Docker Desktop, and Windows Subsystem for Linux (WSL2) for the pro
 
 Install Docker Desktop from this [page](https://www.docker.com/)
 
-After completion, make sure to install WSL2, and update if you have WSL. Issue the following command in your terminal of choice
+After completion, Run the following command in your terminal of choice
 ```
-wsl --install
+wsl --update
 ```
 Now wait for the setup to complete
 
