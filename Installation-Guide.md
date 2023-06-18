@@ -8,7 +8,7 @@ This guide is written for `WhisperingNova v1.0` if you think there's a version m
 ### 2) Set up Docker
 - Get docker up and running on your computer. [read this](https://github.com/NONAN23x/WhisperingNova/wiki/Installing-Docker)
 
-### 4) Clone the repository
+### 3) Clone the repository
 - Run this command on your preferred Terminal/CommandPrompt/Shell
 ```
 git clone https://github.com/NONAN23x/WhisperingNova
@@ -16,13 +16,13 @@ git clone https://github.com/NONAN23x/WhisperingNova
 - Above command will download the project to your computer, A new folder called `WhisperingNova` will be created, navigate to this folder using command line
 `cd WhisperingNova`
 
-### 5) Initialize Docker Images, (Only need to do this once, and they will persist across boots)
+### 4) Initialize Docker Images, (Only need to do this once, and they will persist across boots)
 - Make sure you are in the project folder, (inside WhisperingNova), and now issue the following command to run the required docker images
 ```
 docker-compose up -d
 ```
 
-### 6) Install required python dependencies
+### 5) Install required python dependencies
 - Make sure you are in the correct folder, and the file `requirements.txt` is present. Now you may manually install the modules using `pip`, or you want to automate the process run the following command
 ```
 pip install -r requirements.txt
